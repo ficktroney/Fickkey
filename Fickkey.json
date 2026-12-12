@@ -1,0 +1,12 @@
+[
+  {
+    "id": "52b52d936c440017",
+    "expiresAt": "2027-12-31",
+    "allowOffline": true
+  },
+  {
+    "id": "android_device_id_2",
+    "expiresAt": "2027-11-30",
+    "allowOffline": false
+  }
+]
